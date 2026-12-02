@@ -60,6 +60,26 @@ A selection of projects from my GitHub profile.
 <tr>
 <td width="50%" valign="top">
 
+
+---
+
+## More Projects
+
+### My Music Player
+
+An HTML-based music player project.
+
+[View Repository →](https://github.com/abicrkt231217-star/my-music-player)
+
+### Scholarship
+
+A scholarship-related web project.
+
+[View Repository →](https://github.com/abicrkt231217-star/SCHOLARSHIP)
+
+---
+
+
 ### Gaurav Tools
 
 Online tools and utilities designed to simplify everyday digital tasks.
