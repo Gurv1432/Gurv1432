@@ -135,11 +135,12 @@ A web development project.
 
 </div>
 
-## Contribution Snake
+
+## Contributions
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Gurv1432/Gurv1432/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/Gurv1432/Gurv1432/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation"/>
 
 </div>
 
