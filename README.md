@@ -1,73 +1,164 @@
 
+<!-- ================================================== -->
+<!-- GAURAV SHYAM SHUKLA | GITHUB PROFILE README         -->
+<!-- ================================================== -->
+
 <div align="center">
 
-# GAURAV SHYAM SHUKLA
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=180&section=header&text=Gaurav%20Shyam%20Shukla&fontSize=38&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Developer%20%7C%20Tech%20Enthusiast%20%7C%20Digital%20Creator&descAlignY=60&descSize=15"/>
 
-### 🚀 Developer | Tech Enthusiast | Digital Creator
+<a href="https://github.com/Gurv1432">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+Digital+Solutions;Turning+Ideas+Into+Reality;Learning+%7C+Building+%7C+Innovating" alt="Typing SVG"/>
+</a>
 
-*Turning Ideas Into Digital Reality.*
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/Gurv1432)
+<a href="https://github.com/Gurv1432?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore_Projects-1D4ED8?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://github.com/Gurv1432">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-Hi! I'm **Gaurav Shyam Shukla**, a passionate developer and technology enthusiast who loves building useful digital solutions.
+I'm **Gaurav Shyam Shukla**, a developer and technology enthusiast interested in building practical digital solutions.
 
-- 💻 Interested in Software & Web Development
-- 🚀 Building practical digital products and applications
-- ☁️ Exploring Cloud Systems and Automation
-- 🤖 Exploring AI and modern technologies
-- 🎯 Focused on learning, creating and innovating
+I enjoy exploring new technologies, experimenting with ideas and developing applications that make everyday tasks easier.
 
----
+My work and interests include:
 
-## 🛠️ Technologies & Tools
+- Software and Web Application Development
+- Automation and Productivity Tools
+- Educational Technology
+- Cloud-Based Applications
+- Exploring AI and Modern Technologies
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,nodejs,html,css,git,github,vscode,sqlite" />
-</p>
+I believe in learning by building and improving with every project.
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| G-PORTAL | Web Application |
-| GSS-PORTAL | Web Development Project |
-| Secret App | Web Application |
-| Secret Update | Web Project |
-| Kinder Book | Educational Web Project |
-
-Explore all my projects:
-
-[![Repositories](https://img.shields.io/badge/Explore-All_Repositories-blue?style=for-the-badge&logo=github)](https://github.com/Gurv1432?tab=repositories)
-
----
-
-## 📊 GitHub Statistics
+## Technologies & Tools
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Gurv1432&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gurv1432&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Gurv1432&theme=tokyonight&hide_border=true)
+<img src="https://skillicons.dev/icons?i=python,js,nodejs,html,css,sqlite,git,github,vscode&perline=9" alt="Technology Stack"/>
 
 </div>
 
 ---
 
+## Featured Projects
+
+A selection of projects from my GitHub profile.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Gaurav Tools
+
+Online tools and utilities designed to simplify everyday digital tasks.
+
+[View Repository →](https://github.com/Gurv1432/gaurav-tools)
+
+</td>
+<td width="50%" valign="top">
+
+### G-PORTAL
+
+A web portal project focused on digital solutions.
+
+[View Repository →](https://github.com/Gurv1432/G-PORTAL)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Family Budgets
+
+A project focused on family budget management.
+
+[View Repository →](https://github.com/Gurv1432/family-budgets)
+
+</td>
+<td width="50%" valign="top">
+
+### Kinder Book
+
+An educational digital project.
+
+[View Repository →](https://github.com/Gurv1432/kinder-book)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ME-CHAT
+
+A chat application project.
+
+[View Repository →](https://github.com/Gurv1432/ME-CHAT)
+
+</td>
+<td width="50%" valign="top">
+
+### Secret Update
+
+A web development project.
+
+[View Repository →](https://github.com/Gurv1432/secret-update)
+
+</td>
+</tr>
+</table>
+
 <div align="center">
 
-### 💡 Think. Build. Innovate. Repeat.
-
-**Thanks for visiting my GitHub Profile!**
+[Explore All Repositories](https://github.com/Gurv1432?tab=repositories)
 
 </div>
 
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gurv1432&bg_color=0d1117&color=38bdf8&line=2563eb&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+
+</div>
+
+## Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Gurv1432/Gurv1432/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+## Connect
+
+<div align="center">
+
+<a href="https://github.com/Gurv1432">
+  <img src="https://img.shields.io/badge/GitHub-Gaurav%20Shyam%20Shukla-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<br/><br/>
+
+**Think. Build. Innovate. Repeat.**
+
+<sub>Thanks for visiting my profile.</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1D4ED8,100:0F172A&height=90&section=footer"/>
+
+</div>
