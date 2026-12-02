@@ -127,13 +127,15 @@ A web development project.
 
 ---
 
+
 ## GitHub Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gurv1432&bg_color=0d1117&color=38bdf8&line=2563eb&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+[![Gaurav's GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Gurv1432&bg_color=ffffff&color=334155&line=2563eb&point=1d4ed8&area=true&hide_border=true&custom_title=GitHub%20Activity)](https://github.com/Gurv1432)
 
 </div>
+
 
 
 ## Contributions
